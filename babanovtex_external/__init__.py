@@ -1,1 +1,1 @@
-from babanovtex import *
+from babanovtex_external.babanovtex_external import *

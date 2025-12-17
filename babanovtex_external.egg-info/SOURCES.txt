@@ -1,0 +1,9 @@
+README.md
+setup.cfg
+setup.py
+babanovtex_external/__init__.py
+babanovtex_external/babanovtex.py
+babanovtex_external.egg-info/PKG-INFO
+babanovtex_external.egg-info/SOURCES.txt
+babanovtex_external.egg-info/dependency_links.txt
+babanovtex_external.egg-info/top_level.txt

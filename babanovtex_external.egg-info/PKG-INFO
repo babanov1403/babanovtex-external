@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: babanovtex-external
+Version: 0.0.1
+Summary: hello world
+Home-page: https://github.com/babanov1403/babanovtex-external
+Author: babanov1403
+Author-email: an1mepacan@yandex.ru
+Project-URL: GitHub, https://github.com/babanov1403/babanovtex-external
+Keywords: pdf tex latex
+Classifier: Programming Language :: Python :: 3.14
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: project-url
+Dynamic: requires-python
+Dynamic: summary
+
+# babanovtex-external

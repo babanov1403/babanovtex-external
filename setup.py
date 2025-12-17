@@ -5,7 +5,7 @@ def readme():
     return f.read()
 
 setup(
-  name='babanovtex-external',
+  name='babanovtex_external',
   version='0.0.1',
   author='babanov1403',
   author_email='an1mepacan@yandex.ru',
